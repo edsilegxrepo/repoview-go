@@ -5,12 +5,12 @@ go 1.26.0
 require (
 	github.com/klauspost/compress v1.20.5
 	github.com/knqyf263/go-rpm-version v0.0.0-20260811110310-1815e1f1b790
-	github.com/ulikunitz/xz v0.5.17
+	github.com/ulikunitz/xz v0.5.18
 )
 
 require (
 	github.com/mattn/go-sqlite3 v1.14.53
-	github.com/sassoftware/go-rpmutils v0.4.0
+	github.com/sassoftware/go-rpmutils v0.5.0
 	go.yaml.in/yaml/v3 v3.0.6
 	pault.ag/go/debian v0.21.4
 )
